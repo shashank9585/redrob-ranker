@@ -1,0 +1,14 @@
+# Ignore large data files
+candidates.jsonl
+candidates.jsonl.gz
+*.npy
+jd_embedding.npy
+candidate_embeddings.npy
+
+# Ignore output files
+submission.csv
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+.DS_Store
